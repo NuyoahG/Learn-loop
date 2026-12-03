@@ -2,6 +2,14 @@
 
 LearnLoop 是一个本地学习工具。上传自己的学习资料后，可以读原文、做笔记、按考点练习和复习，也可以请小栗老师结合自己的学习记录讲解。
 
+## 下载 Windows 桌面版
+
+**LearnLoop 0.1.3** 适用于 64 位 Windows，安装包约 223.3 MiB。[下载安装包](https://github.com/NuyoahG/Learn-loop/releases/download/v0.1.3/LearnLoop-Setup-0.1.3-x64.exe) · [查看发布页](https://github.com/NuyoahG/Learn-loop/releases/tag/v0.1.3)
+
+双击安装包，选择安装目录，然后在开始菜单搜索 **LearnLoop**。桌面版自带运行环境和 SQLite，首次启动会创建空白资料库。注册本地账号后即可导入自己的学习资料。使用 AI 问答、出题或小栗聊天时，请联网并在「个人中心 → 模型设置」保存自己的 DeepSeek API Key。
+
+升级时请先关闭 LearnLoop，再沿用原安装目录。资料保存位置和文件校验方法见 [桌面版安装说明](docs/windows-install.md)。
+
 | 功能 | 在哪里使用 |
 | --- | --- |
 | PDF 阅读、目录、缩放、高亮和笔记 | 资料阅读 |
@@ -11,7 +19,7 @@ LearnLoop 是一个本地学习工具。上传自己的学习资料后，可以�
 | 按复习计划回顾知识点 | 今日复习 |
 | 查看辅导记录、修改反馈和管理提醒 | 小栗老师 |
 
-## 本地启动
+## 网页版开发环境启动
 
 下面以 Windows 为例。需要 MySQL 8.4、JDK 21、Python 3.13、Node.js 24、npm 和 PowerShell 7。命令中的路径以这个仓库的根目录为起点。
 
